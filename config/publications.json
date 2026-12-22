@@ -1,0 +1,550 @@
+[
+  {
+    "id": "laro",
+    "title": "LARO: Look-Ahead and Roll-Out with a Dual-Mode World-Action Model for Visual Navigation",
+    "image": "assets/publications/laro.png",
+    "abstract": "LARO helps a robot navigate to a place shown in a goal image. In Look-Ahead mode, a world model predicts how the scene should change on the way to the goal and drafts a trajectory to guide a diffusion policy. In Roll-Out mode, the same model predicts what the robot would see after following each candidate trajectory, this time without access to the goal image. LARO ranks the candidates by comparing those predictions with the goal. The model works with compact visual features, so it can evaluate several trajectories together without rendering full images. On a quadruped robot, LARO ran at 10 Hz and reached the goal in 86.7% of zero-shot trials.",
+    "authors": [
+      {
+        "text": "Zonghui Hua*, Hao Su*, "
+      },
+      {
+        "text": "Yuehao Huang",
+        "strong": true
+      },
+      {
+        "text": ", Jingke Wang, Xiaoman Wang, Yong Liu, Jiajun Lv†"
+      }
+    ],
+    "venue": "arXiv 2026",
+    "venueType": "preprint",
+    "tags": [
+      "Visual Navigation",
+      "World Models",
+      "Trajectory Planning"
+    ],
+    "link": "https://arxiv.org/abs/2612.26008",
+    "projectUrl": "https://laronav.github.io/",
+    "citation": "Zonghui Hua, Hao Su, Yuehao Huang, Jingke Wang, Xiaoman Wang, Yong Liu, Jiajun Lv. “LARO: Look-Ahead and Roll-Out with a Dual-Mode World-Action Model for Visual Navigation.” arXiv preprint arXiv:2612.26008, 2026.",
+    "pdfUrl": "https://arxiv.org/pdf/2612.26008"
+  },
+  {
+    "id": "navdata",
+    "title": "NavDATA: Dynamic-Aware Trajectory Augmentation from Action-Free RGB Videos for Navigation Learning",
+    "image": "assets/publications/navdata.jpg",
+    "abstract": "A video shows only the path the camera took, and a robot may be unable to follow it. NavDATA reconstructs the scene from RGB video and predicts where moving obstacles will be when the robot reaches each point along a route. A planner then generates alternative trajectories for different goals and starting speeds while respecting the robot's motion constraints. The authors used 31.41 hours of video to generate 1.376 million trajectories for training a visual navigation policy. At deployment, the robot can run the policy without reconstructing the scene or running the offline planner.",
+    "authors": [
+      {
+        "text": "Jiayi Zeng, Hao Su, Bingran Chen, "
+      },
+      {
+        "text": "Yuehao Huang",
+        "strong": true
+      },
+      {
+        "text": ", Kai Tang, Zonghui Hua, Xiaoman Wang, Yong Liu, Jiajun Lv†"
+      }
+    ],
+    "venue": "arXiv 2026",
+    "venueType": "preprint",
+    "tags": [
+      "Visual Navigation",
+      "Trajectory Augmentation",
+      "Dynamic Obstacle Avoidance"
+    ],
+    "link": "https://arxiv.org/abs/2612.24029",
+    "projectUrl": "https://navdata.pages.dev/",
+    "citation": "Jiayi Zeng, Hao Su, Bingran Chen, Yuehao Huang, Kai Tang, Zonghui Hua, Xiaoman Wang, Yong Liu, Jiajun Lv. “NavDATA: Dynamic-Aware Trajectory Augmentation from Action-Free RGB Videos for Navigation Learning.” arXiv preprint arXiv:2612.24029, 2026.",
+    "pdfUrl": "https://arxiv.org/pdf/2612.24029"
+  },
+  {
+    "id": "activemoma",
+    "title": "ActiveMoMa: Distilling Verified Active Recovery for Efficient Agentic Mobile Manipulation",
+    "image": "assets/publications/activemoma.png",
+    "abstract": "Vision-language agents for mobile manipulation are increasingly distilled from frontier models into compact students for local deployment, yet prevailing training treats the teacher's reply to a failed skill as ground truth rather than as an untested answer. Executing candidate retries from saved simulator states reveals two obstacles: most failures of a distilled student admit no successful retry, and its teacher, which answers without execution, distinguishes them only weakly, so imitation makes the student more persistent. Methods that retain only verified corrections provide no label for failures the agent should abandon. We introduce ActiveMoMa, a framework that decouples recovery proposal from verification. Its verified distillation executes candidates from the teacher, the student and a parameter grid from saved states of the student's own failures. The outcomes supervise the retry-or-replan decision, the skill parameterization and the replan target, and the student learns active recovery: to retry where a retry can succeed and otherwise to seek another way to complete the task. Trained solely in simulation on a different robot, it transfers to a real robot and new tasks through a shared skill interface for perception, planning and physical grasping whose tools report only measured outcomes. On BEHAVIOR-1K, ActiveMoMa replans at 54% of unrecoverable failures and 13% of recoverable ones, whereas its teacher does so at 38% and 24%, and the same student without verification at 3% and 0%. On unseen instances of six household tasks it attains 72.4%, against 66.4% without verification and within one point of its teacher. The 8B student decides over 8× faster than its teacher and wastes about 40% fewer calls after failures than without verification. Executed outcomes thus supervise recovery more effectively than a stronger model's untested judgment.",
+    "authors": [
+      {
+        "text": "Lin Qian, "
+      },
+      {
+        "text": "Yuehao Huang",
+        "strong": true
+      },
+      {
+        "text": ", Xinhai Li‡, Xiaotao Zhang, Xuanrui Cui, Hujun Yin†, Chenjia Bai†, Xuelong Li†"
+      }
+    ],
+    "venue": "arXiv 2026",
+    "venueType": "preprint",
+    "tags": [
+      "Mobile Manipulation",
+      "Knowledge Distillation",
+      "Active Recovery"
+    ],
+    "link": "https://arxiv.org/abs/2612.03729",
+    "codeUrl": "https://github.com/Gamma-Robot/ActiveMoMa",
+    "projectUrl": "https://activemoma.github.io/",
+    "citation": "Lin Qian, Yuehao Huang, Xinhai Li, Xiaotao Zhang, Xuanrui Cui, Hujun Yin, Chenjia Bai, Xuelong Li. “ActiveMoMa: Distilling Verified Active Recovery for Efficient Agentic Mobile Manipulation.” arXiv preprint arXiv:2612.03729, 2026.",
+    "pdfUrl": "https://arxiv.org/pdf/2612.03729"
+  },
+  {
+    "id": "deconav-act",
+    "title": "DeCoNav-Act: Benchmarking Collective Physical Capability in Multi-Robot Mobile Manipulation",
+    "image": "assets/publications/deconav-act.png",
+    "abstract": "Robot teams can split workloads or combine complementary bodies, but only if each robot leaves the shared world in a state its teammate can use. Existing multi-robot benchmarks emphasize task allocation and skill sequencing, rarely testing whether the resulting physical states are usable. To evaluate collective physical capability, we introduce DeCoNav-Act, a benchmark for language-guided multi-robot mobile manipulation in a shared physics simulation. Its 350 homogeneous and 150 heterogeneous tasks, each verified by joint reference execution, span two coordination mechanisms: parallel workloads in shared space and physical dependencies in which one robot establishes a condition for a teammate to use. Beyond team success, DeCoNav-Act measures path efficiency and handoff coverage and success, and adds a diagnostic from verified pre-handoff states. Evaluating sensor-grounded adaptations of ASPIRE and RAX and our agent CoMoMa, we find that with GPT-5.6-luna no method completes a task, at most 8.8% of dependencies are reached, and even from pre-handoff states no handoff is completed; with GPT-6.1-sol, CoMoMa establishes the condition in 26.5% of trials, but only 4.1% succeed.",
+    "authors": [
+      {
+        "text": "Yunzi Wu*, Sunyao Zhou*, Xiaotao Zhang*, Yucheng Deng*, "
+      },
+      {
+        "text": "Yuehao Huang",
+        "strong": true
+      },
+      {
+        "text": ", Lin Qian, Xuanrui Cui, Xinhai Li‡, Chenjia Bai†, Hongqing Chu†, Xuelong Li†"
+      }
+    ],
+    "venue": "arXiv 2026",
+    "venueType": "preprint",
+    "tags": [
+      "Multi-Robot Collaboration",
+      "Mobile Manipulation",
+      "Embodied AI Benchmarks"
+    ],
+    "link": "https://arxiv.org/abs/2611.32683",
+    "citation": "Yunzi Wu, Sunyao Zhou, Xiaotao Zhang, Yucheng Deng, Yuehao Huang, Lin Qian, Xuanrui Cui, Xinhai Li, Chenjia Bai, Hongqing Chu, Xuelong Li. “DeCoNav-Act: Benchmarking Collective Physical Capability in Multi-Robot Mobile Manipulation.” arXiv preprint arXiv:2611.32683, 2026.",
+    "pdfUrl": "https://arxiv.org/pdf/2611.32683"
+  },
+  {
+    "id": "gamma-scape",
+    "title": "γ-Scape: An Agent-Centric World for Mobile Embodied Intelligence",
+    "image": "assets/publications/γ-Scape.png",
+    "abstract": "Recent embodied agents construct and adapt robot behavior through executable programs, tool use, and interaction feedback. Studying these systems in mobile manipulation calls for physical worlds that connect agent-directed execution with its physical consequences and reusable interaction experience. We introduce γ-Scape, an agent-centric simulation and benchmark platform for mobile embodied intelligence. Agents compose motion tools and learned skills to carry out complete tasks that combine navigation and manipulation in a persistent physical world. BenchForge grounds structured objectives in physical task instances with instructions, reference programs, and goal evaluators, defining task goals while preserving agents' choice of valid solutions. An agentic collection harness further enables agents to produce demonstrations by carrying out contact-rich interactions through sustained control and physical feedback. Assisted reference execution and human guidance provide complementary experience. The resulting tool traces and aligned observation–action records support program refinement and policy learning, with common task-goal criteria for subsequent evaluation. We benchmark representative agent systems on complete tasks and demonstrate contact collection and trace-informed program revision. Together, these workflows provide infrastructure for research on embodied recursive self-improvement.",
+    "authors": [
+      {
+        "text": "Xiaotao Zhang*, Lin Qian*, Hao Zhang*, Xuanrui Cui*, "
+      },
+      {
+        "text": "Yuehao Huang",
+        "strong": true
+      },
+      {
+        "text": ", Yunzi Wu, Yucheng Deng, Jiankun Dong, Hujun Yin, Xinhai Li‡, Chenjia Bai†, Xuelong Li†"
+      }
+    ],
+    "venue": "arXiv 2026",
+    "venueType": "preprint",
+    "tags": [
+      "Mobile Manipulation",
+      "Embodied Intelligence",
+      "Simulation Benchmarks"
+    ],
+    "link": "https://arxiv.org/abs/2611.27306",
+    "projectUrl": "https://gamma-scape.github.io/",
+    "citation": "Xiaotao Zhang, Lin Qian, Hao Zhang, Xuanrui Cui, Yuehao Huang, Yunzi Wu, Yucheng Deng, Jiankun Dong, Hujun Yin, Xinhai Li, Chenjia Bai, Xuelong Li. “γ-Scape: An Agent-Centric World for Mobile Embodied Intelligence.” arXiv preprint arXiv:2611.27306, 2026.",
+    "pdfUrl": "https://arxiv.org/pdf/2611.27306"
+  },
+  {
+    "id": "avert-vln",
+    "title": "AVERT-VLN: Abstention-aware Visual Error Recovery and Training for Vision-and-Language Navigation",
+    "image": "assets/publications/avertvln.png",
+    "abstract": "AVERT-VLN helps a navigation agent recognize when it has strayed from a route, ask a person for a correction, and learn from the mistake. A separate vision-language monitor compares the route instruction with the agent's recent and current views. The authors train it on 40,000 normal routes and 20,000 routes with simulated deviations. During deployment, the agent can pause for help. Afterward, it uses decisions from failed runs to learn which actions would have kept it on course. With human assistance, the system completed 76.2% of tasks on R2R-CE and 66.3% on RxR-CE in previously unseen validation environments.",
+    "authors": [
+      {
+        "text": "Minrui Liu*, Jingke Wang*, "
+      },
+      {
+        "text": "Yuehao Huang",
+        "strong": true
+      },
+      {
+        "text": ", Hao Su, Jiajun Lv, Yukai Ma‡, Yong Liu†"
+      }
+    ],
+    "venue": "arXiv 2026",
+    "venueType": "preprint",
+    "tags": [
+      "Vision-and-Language Navigation",
+      "Human-Assisted Navigation",
+      "Preference Learning"
+    ],
+    "link": "https://arxiv.org/abs/2609.39579",
+    "projectUrl": "https://minrui-liu.github.io/avert-vln/",
+    "citation": "Minrui Liu, Jingke Wang, Yuehao Huang, Hao Su, Jiajun Lv, Yukai Ma, Yong Liu. “AVERT-VLN: Abstention-aware Visual Error Recovery and Training for Vision-and-Language Navigation.” arXiv preprint arXiv:2609.39579, 2026.",
+    "pdfUrl": "https://arxiv.org/pdf/2609.39579"
+  },
+  {
+    "id": "river-vln",
+    "title": "RiverVLN: Phase-Grounded Temporal Vision–Language Navigation for Unmanned Surface Vehicles",
+    "image": "assets/publications/river-vln.png",
+    "abstract": "RiverVLN tests whether an unmanned boat can follow a multi-step instruction on a river, where landmarks can be hard to distinguish and the vessel needs time to turn. Its navigation system, PGT-NAV, breaks the instruction into stages and uses camera observations and motion history to track which stage the boat has reached. It repeatedly predicts a short path and adjusts it as new observations arrive. PGT-NAV completed 79% of tasks on average in closed-loop Unity–ROS tests. The authors also evaluated the system on previously unseen bridge openings and on a physical vessel.",
+    "authors": [
+      {
+        "text": "Jieling Wu, "
+      },
+      {
+        "text": "Yuehao Huang",
+        "strong": true
+      },
+      {
+        "text": ", Jiajun Lv, Tao Huang, Yong Liu, Weiwei Liu"
+      }
+    ],
+    "venue": "arXiv 2026",
+    "venueType": "preprint",
+    "tags": [
+      "Vision-and-Language Navigation",
+      "Unmanned Surface Vehicles",
+      "Maritime Navigation"
+    ],
+    "link": "https://arxiv.org/abs/2609.23423",
+    "citation": "Jieling Wu, Yuehao Huang, Jiajun Lv, Tao Huang, Yong Liu, Weiwei Liu. “RiverVLN: Phase-Grounded Temporal Vision–Language Navigation for Unmanned Surface Vehicles.” arXiv preprint arXiv:2609.23423, 2026.",
+    "pdfUrl": "https://arxiv.org/pdf/2609.23423"
+  },
+  {
+    "id": "wnm-3d",
+    "title": "WNM-3D: A World Navigation Model with 3D Scene Conditioning for Closed-Loop VLN",
+    "image": "assets/publications/wnm-3d.png",
+    "abstract": "Recent vision-language navigation (VLN) systems increasingly adapt pretrained vision-language models (VLMs) into vision-language-action (VLA) policies that map egocentric observations and language instructions directly to navigation actions. Although semantically capable, such action-centric training does not explicitly model how the agent's visual observations should evolve under its predicted motion. Generative world-action models (WAMs) jointly predict future observations and actions, yet existing WAMs for continuous VLN do not condition joint future-view and action generation on geometry-aware representations inferred from the observed history. We present WNM-3D, a generative World Navigation Model with 3D scene conditioning for continuous VLN. To consolidate past observations into persistent scene context, a frozen feed-forward geometry encoder extracts geometry-aware representations from the monocular egocentric RGB history, and a trainable 3D Scene-to-Token Adapter converts them into a fixed-length prefix in the token space of the world-action Diffusion Transformer. Through block-causal attention, this prefix conditions every future video-action block, providing a shared geometric context for both future-view and action generation. We train WNM-3D through supervised world-action fine-tuning on A*-generated demonstrations, DAgger-style adaptation on policy-visited states, and DanceGRPO-based closed-loop policy optimization. Experiments on GN-Bench show that WNM-3D outperforms strong VLM-based navigation policies and its 2D-conditioned counterpart in closed-loop navigation. On a fixed near-goal evaluation set, WNM-3D also achieves higher flow-action consistency and lower visual-motion error.",
+    "authors": [
+      {
+        "text": "Yuehao Huang*",
+        "strong": true
+      },
+      {
+        "text": ", Yunzi Wu*, Xiaotao Zhang*, Xinhai Li‡, Jiankun Dong, Jiajun Lv, Chi Zhang, Chenjia Bai†, Yong Liu†, Xuelong Li†"
+      }
+    ],
+    "venue": "ICLR 2027",
+    "venueType": "conference",
+    "tags": [
+      "Vision-and-Language Navigation",
+      "World Models",
+      "3D Scene Conditioning"
+    ],
+    "link": "https://arxiv.org/abs/2608.07267",
+    "codeUrl": "https://github.com/TeleHuman/WNM-3D",
+    "projectUrl": "https://wnm-3d.github.io/",
+    "citation": "Yuehao Huang, Yunzi Wu, Xiaotao Zhang, Xinhai Li, Jiankun Dong, Jiajun Lv, Chi Zhang, Chenjia Bai, Yong Liu, Xuelong Li. “WNM-3D: A World Navigation Model with 3D Scene Conditioning for Closed-Loop VLN.” arXiv preprint arXiv:2608.07267, 2026.",
+    "pdfUrl": "https://arxiv.org/pdf/2608.07267"
+  },
+  {
+    "id": "sage-nav",
+    "doi": "10.1109/IROS61738.2026.11776529",
+    "title": "SAGE-Nav: Leveraging LLM Planning and Alignment Fusion for Hierarchical Scene Graph-Guided Navigation",
+    "image": "assets/publications/sage-nav.png",
+    "abstract": "Object-Goal Navigation (ObjNav) requires embodied agents to autonomously locate specified targets relying exclusively on egocentric visual observations. Current monolithic methods often struggle with long-horizon reasoning and exhibit suboptimal generalization in novel environments. To overcome these limitations, we propose SAGE-Nav, a novel hierarchical framework that integrates the reasoning capabilities of Large Language Models (LLMs) with dynamic scene graphs. Crucially, our architecture effectively decouples asynchronous global semantic planning from the high-frequency reactive control loop. The LLM acts as a global planner, decomposing abstract instructions into a sequence of semantically grounded waypoints. To translate these plans into dense multimodal guidance, we design a Hierarchical Scene Graph Encoder (HSGE) that leverages relational graph convolutions to produce structure-aware embeddings preserving both semantic and spatial topology. Furthermore, we develop the Goal-aware Alignment-Fusion Network (GAFN) to dynamically fuse real-time perception with these structural priors. By utilizing an adaptive gating mechanism with an explicit inductive bias, GAFN ensures robust visual-topological alignment for the low-level policy. Extensive evaluations in the AI2-THOR and RoboTHOR environments demonstrate that SAGE-Nav achieves state-of-the-art performance, showcasing substantial gains in navigation efficiency and zero-shot generalizability while maintaining the minimal control latency necessary for physical robotic deployment.",
+    "authors": [
+      {
+        "text": "Hao Su*, "
+      },
+      {
+        "text": "Yuehao Huang*",
+        "strong": true
+      },
+      {
+        "text": ", Yukai Ma, Yong Liu†, Jiajun Lv†"
+      }
+    ],
+    "venue": "IROS 2026",
+    "venueType": "conference",
+    "tags": [
+      "Object-Goal Navigation",
+      "Scene Graphs",
+      "LLM Planning"
+    ],
+    "link": "https://arxiv.org/abs/2606.25497",
+    "citation": "Hao Su, Yuehao Huang, Yukai Ma, Yong Liu, Jiajun Lv. “SAGE-Nav: Leveraging LLM Planning and Alignment Fusion for Hierarchical Scene Graph-Guided Navigation.” IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), 2026.",
+    "pdfUrl": "https://arxiv.org/pdf/2606.25497"
+  },
+  {
+    "id": "drivestack-vla",
+    "title": "DriveStack-VLA: Render-Teacher Alignment for End-to-End Autonomous Driving",
+    "image": "assets/publications/drivestack.jpg",
+    "abstract": "Vision-Language-Action driving models convert a pretrained Vision-Language Model into a driving policy, allowing them to use world knowledge and follow language guidances. However, existing VLA driving models still lack driving-oriented spatial intelligence: their policies are mainly grounded on perspective image tokens and language priors, while precise motion planning requires metric geometry, top-down scene structure, and attention to safety-critical perceptual cues. This limitation makes current models vulnerable to weak visual geometry modeling and perceptual coverage in expert demonstrations. In this paper, we present DriveStack-VLA, a framework built upon a large VLM backbone. To strengthen the spatial grounding of VLA driving, we develop dual visual modeling components. We inject a Bird-Eye-View representation into the Large Language Model decoder through a DeepStack-style connection, and propose Render-Teacher Alignment to align the perceptual focus of real images with that of rasterized images. Furthermore, to bridge the gap in multimodal trajectory selection, we introduce a head-based self-critique module that ranks sampled trajectories and conditionally refines the best one. DriveStack-VLA achieves 91.6 PDMS on NAVSIMv1, 91.0 EPDMS on NAVSIMv2 (with the human penalty filter enabled), and a driving score of 79.49 with a success rate of 56.36\\% on the closed-loop Bench2Drive. More visualizations are available on our project page: https://anonymous.4open.science/w/drivestack-vla/.",
+    "authors": [
+      {
+        "text": "Jingke Wang*, Zhenru Zhao*, Shuangming Lei, Hao Su, "
+      },
+      {
+        "text": "Yuehao Huang",
+        "strong": true
+      },
+      {
+        "text": ", Kai Tang, Yijia Xie, Guanglin Xu, Aixue Ye, Yukai Ma†, Yong Liu†"
+      }
+    ],
+    "venue": "IEEE RA-L 2026",
+    "venueType": "journal",
+    "tags": [
+      "Autonomous Driving",
+      "Vision-Language-Action Models",
+      "Bird's-Eye View"
+    ],
+    "link": "https://arxiv.org/abs/2606.24051",
+    "projectUrl": "https://anonymous.4open.science/w/drivestack-vla/",
+    "citation": "Jingke Wang, Zhenru Zhao, Shuangming Lei, Hao Su, Yuehao Huang, Kai Tang, Yijia Xie, Guanglin Xu, Aixue Ye, Yukai Ma, Yong Liu. “DriveStack-VLA: Render-Teacher Alignment for End-to-End Autonomous Driving.” IEEE Robotics and Automation Letters, accepted for publication, 2026.",
+    "pdfUrl": "https://arxiv.org/pdf/2606.24051"
+  },
+  {
+    "id": "gn0",
+    "title": "GN0: Toward a Unified Paradigm for Generation, Evaluation, and Policy Learning in Visual-Language Navigation",
+    "image": "assets/publications/gn0.png",
+    "abstract": "GN0 pairs GN-Matrix, a navigation dataset, with a 3D Gaussian splatting simulator. Its GN-Bench benchmark evaluates agents on tasks that include following a person, following instructions, and finding a goal. The BAE policy learns from demonstrations and reinforcement learning.",
+    "authors": [
+      {
+        "text": "Xinhai Li*‡, Xiaotao Zhang*, "
+      },
+      {
+        "text": "Yuehao Huang*",
+        "strong": true
+      },
+      {
+        "text": ", Jiankun Dong*, Tianhang Wang*, Sunyao Zhou*, Yunzi Wu*, Chengnuo Sun, Yunfei Ge, Qizhen Weng, Chi Zhang, Chenjia Bai†, Xuelong Li†"
+      }
+    ],
+    "venue": "arXiv 2026",
+    "venueType": "preprint",
+    "tags": [
+      "Vision-and-Language Navigation",
+      "Simulation",
+      "Reinforcement Learning"
+    ],
+    "link": "https://arxiv.org/abs/2606.03682",
+    "codeUrl": "https://github.com/TeleHuman/GN0",
+    "projectUrl": "https://telehuman-gn0.github.io/",
+    "citation": "Xinhai Li, Xiaotao Zhang, Yuehao Huang, Jiankun Dong, Tianhang Wang, Sunyao Zhou, Yunzi Wu, Chengnuo Sun, Yunfei Ge, Qizhen Weng, Chi Zhang, Chenjia Bai, Xuelong Li. “GN0: Toward a Unified Paradigm for Generation, Evaluation, and Policy Learning in Visual-Language Navigation.” arXiv preprint arXiv:2606.03682, 2026.",
+    "pdfUrl": "https://arxiv.org/pdf/2606.03682"
+  },
+  {
+    "id": "drive-cascade",
+    "doi": "10.1109/CVPRF71909.2026.00438",
+    "title": "Drive-Cascade: Autoregressive Occupancy to LiDAR and Video Synthesis",
+    "image": "assets/publications/drivecascade.png",
+    "abstract": "Drive-Cascade first predicts how a driving scene's 3D occupancy changes over time. It then uses that shared geometry to synthesize LiDAR scans and video that depict the same scene.",
+    "authors": [
+      {
+        "text": "Shuangming Lei*, "
+      },
+      {
+        "text": "Yuehao Huang*",
+        "strong": true
+      },
+      {
+        "text": ", Yi Yao, Yijia Xie, Jingke Wang, Ruoyu Wang, Jiajun Lv, Guanglin Xu, Aixue Ye, Bingbing Liu, Siyuan Cheng, Hongbo Zhang, Yukai Ma†, Yong Liu†"
+      }
+    ],
+    "venue": "CVPRF 2026",
+    "venueType": "conference",
+    "tags": [
+      "Autonomous Driving",
+      "LiDAR",
+      "Video Synthesis"
+    ],
+    "link": "https://openaccess.thecvf.com/content/CVPR2026F/html/Lei_Drive-Cascade_Autoregressive_Occupancy_to_LiDAR_and_Video_Synthesis_CVPRF_2026_paper.html",
+    "projectUrl": "https://summersray.github.io/Drive-Cascade/",
+    "citation": "Shuangming Lei, Yuehao Huang, Yi Yao, Yijia Xie, Jingke Wang, Ruoyu Wang, Jiajun Lv, Guanglin Xu, Aixue Ye, Bingbing Liu, Siyuan Cheng, Hongbo Zhang, Yukai Ma, Yong Liu. “Drive-Cascade: Autoregressive Occupancy to LiDAR and Video Synthesis.” Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (Findings), pp. 4552–4561, 2026.",
+    "pdfUrl": "https://summersray.github.io/Drive-Cascade/static/pdfs/drive-cascade-scholar.pdf"
+  },
+  {
+    "id": "sparseworld",
+    "doi": "10.1109/IROS61738.2026.11777033",
+    "title": "SparseWorld: Enhancing End-to-End Autonomous Driving via World Models with Sparse Scene Representation",
+    "image": "assets/publications/sparseworld.png",
+    "abstract": "Recently, world models have made significant progress in enhancing end-to-end driving systems through both future situation forecasting and improved scene understanding. However, existing driving world models are typically built upon dense scene representations, causing high computational costs and redundant information. In this paper, we present SparseWorld, a lightweight world model that focuses on predicting only the critical layout of the scene, enabling efficient future forecasting for end-to-end driving systems. SparseWorld first performs autoregressive rollout to forecast future map elements and surrounding agents, enabling the model to learn how driving scenarios evolve over time. It then leverages these predicted futures to refine downstream motion prediction and trajectory planning. Specifically, we propose a Sparse Dreamer that anticipates future instances in the latent space through joint temporal and spatial attention. By interacting with predicted future instances, the motion planner captures more accurate motion patterns and generates more informed and safety-aware trajectories. Extensive experiments demonstrate that SparseWorld significantly reduces collision risk and achieves state-of-the-art performance on the open-loop planning metrics of the nuScenes dataset with a collision rate of 0.05%. Moreover, it substantially outperforms the baseline method in closed-loop planning metrics on the Bench2Drive benchmark. Supplementary material is available at the project page: https://wryzju.github.io/SparseWorld/.",
+    "authors": [
+      {
+        "text": "Ruoyu Wang*, Jingke Wang*, Yukai Ma, "
+      },
+      {
+        "text": "Yuehao Huang",
+        "strong": true
+      },
+      {
+        "text": ", Shuangming Lei, Guanglin Xu, Aixue Ye, Yong Liu†"
+      }
+    ],
+    "venue": "IROS 2026",
+    "venueType": "conference",
+    "tags": [
+      "Autonomous Driving",
+      "World Models",
+      "Sparse Scene Representation"
+    ],
+    "link": "https://arxiv.org/abs/2605.24354",
+    "projectUrl": "https://wryzju.github.io/SparseWorld/",
+    "citation": "Ruoyu Wang, Jingke Wang, Yukai Ma, Yuehao Huang, Shuangming Lei, Guanglin Xu, Aixue Ye, Yong Liu. “SparseWorld: Enhancing End-to-End Autonomous Driving via World Models with Sparse Scene Representation.” IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), 2026.",
+    "pdfUrl": "https://arxiv.org/pdf/2605.24354"
+  },
+  {
+    "id": "pa-evio",
+    "doi": "10.1109/TIM.2026.3652739",
+    "title": "PA-EVIO: Polarity-aided Event-Visual-Inertial Odometry with Adaptive Event Representation",
+    "image": "assets/publications/pa-evio.png",
+    "abstract": "Event cameras have received extensive research interest because of their advantages over conventional cameras in high-speed motion and high-dynamic-range (HDR) environments. In this article, we present a polarity-aided event–visual–inertial odometry system (PA-EVIO) that integrates the time-surface generation module, the feature processing module, and the state estimator module. Unlike the exponential decay with a fixed decay rate, the event adaptive decay, based on an event activity model, adjusts the decay rate according to the dynamics of the event stream and provides better texture performance. We propose a compensation method to enhance the robustness of feature tracking with polarity-weighted time surfaces and alleviate the adverse effect of polarity fluctuations caused by motion direction changes. The proposed odometry leverages the advantages of event cameras while also incorporating visual information to enhance robustness, particularly in scenarios where the event data is sparse or the image data is of good quality. We conduct extensive experiments to evaluate the proposed method, covering scenarios with high dynamic range and aggressive motion speed. The results from the DAVIS240C, HKU-Arclab, and UZH-FPV datasets indicate that our method outperforms other EIO and EVIO methods with real-time performance. The code will be released at https://github.com/APRIL-ZJU/PA-EVIO.",
+    "authors": [
+      {
+        "text": "Kai Tang*, Xiaolei Lang*, Yukai Ma, "
+      },
+      {
+        "text": "Yuehao Huang",
+        "strong": true
+      },
+      {
+        "text": ", Yaqing Gu, Laijian Li, Jie Ren, Yong Liu†, Jiajun Lv†"
+      }
+    ],
+    "venue": "IEEE TIM 2026",
+    "venueType": "journal",
+    "tags": [
+      "Event Cameras",
+      "Visual-Inertial Odometry"
+    ],
+    "link": "https://ieeexplore.ieee.org/abstract/document/11345289",
+    "codeUrl": "https://github.com/APRIL-ZJU/PA-EVIO",
+    "citation": "Kai Tang, Xiaolei Lang, Yukai Ma, Yuehao Huang, Yaqing Gu, Laijian Li, Jie Ren, Yong Liu, Jiajun Lv. “PA-EVIO: Polarity-aided Event-Visual-Inertial Odometry with Adaptive Event Representation.” IEEE Transactions on Instrumentation and Measurement, 2026."
+  },
+  {
+    "id": "mas-bench",
+    "doi": "10.18653/v1/2026.acl-long.316",
+    "title": "MAS-Bench: A Unified Benchmark for Shortcut-Augmented Hybrid Mobile GUI Agents",
+    "image": "assets/publications/mas-bench.png",
+    "abstract": "MAS-Bench evaluates how mobile agents combine on-screen actions with shortcuts such as API calls, deep links, and automation scripts. Across 139 tasks in 11 apps, it uses nine metrics to compare agents that rely on the screen alone with those that can use 88 predefined shortcuts. It also tests whether agents can build reusable shortcuts of their own and how well those shortcuts perform.",
+    "authors": [
+      {
+        "text": "Pengxiang Zhao*, Guangyi Liu*, YaoZhen Liang*, Weiqing He, Zhengxi Lu, WenHao Wang, "
+      },
+      {
+        "text": "Yuehao Huang",
+        "strong": true
+      },
+      {
+        "text": ", Yuxiang Chai, Zhaolu Kang, Yaxuan Guo, Hao Wang, Kexin Zhang†, Liang Liu‡, Yong Liu†"
+      }
+    ],
+    "venue": "ACL 2026",
+    "venueType": "conference",
+    "tags": [
+      "Mobile GUI Agents",
+      "Benchmarking"
+    ],
+    "link": "https://aclanthology.org/2026.acl-long.316/",
+    "citation": "Pengxiang Zhao, Guangyi Liu, Yaozhen Liang, Weiqing He, Zhengxi Lu, WenHao Wang, Yuehao Huang, Yuxiang Chai, Zhaolu Kang, Yaxuan Guo, Hao Wang, Kexin Zhang, Liang Liu, Yong Liu. “MAS-Bench: A Unified Benchmark for Shortcut-Augmented Hybrid Mobile GUI Agents.” Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), pp. 6960–6985, 2026. https://doi.org/10.18653/v1/2026.acl-long.316",
+    "pdfUrl": "https://arxiv.org/pdf/2509.06477"
+  },
+  {
+    "id": "simgenhoi",
+    "title": "SimGenHOI: Physically Realistic Whole-Body Humanoid-Object Interaction via Generative Modeling and Reinforcement Learning",
+    "image": "assets/publications/simgenhoi.png",
+    "abstract": "Generating physically realistic humanoid-object interactions (HOI) is a fundamental challenge in robotics. Existing HOI generation approaches, such as diffusion-based models, often suffer from artifacts such as implausible contacts, penetrations, and unrealistic whole-body actions, which hinder successful execution in physical environments. To address these challenges, we introduce SimGenHOI, a unified framework that combines the strengths of generative modeling and reinforcement learning to produce controllable and physically plausible HOI. Our HOI generative model, based on Diffusion Transformers (DiT), predicts a set of key actions conditioned on text prompts, object geometry, sparse object waypoints, and the initial humanoid pose. These key actions capture essential interaction dynamics and are interpolated into smooth motion trajectories, naturally supporting long-horizon generation. To ensure physical realism, we design a contact-aware whole-body control policy trained with reinforcement learning, which tracks the generated motions while correcting artifacts such as penetration and foot sliding. Furthermore, we introduce a mutual fine-tuning strategy, where the generative model and the control policy iteratively refine each other, improving both motion realism and tracking robustness. Extensive experiments demonstrate that SimGenHOI generates realistic, diverse, and physically plausible humanoid-object interactions, achieving significantly higher tracking success rates in simulation and enabling long-horizon manipulation tasks. Code will be released upon acceptance on our project page: https://xingxingzuo.github.io/simgen_hoi/",
+    "authors": [
+      {
+        "text": "Yuhang Lin, Yijia Xie, Jiahong Xie, "
+      },
+      {
+        "text": "Yuehao Huang",
+        "strong": true
+      },
+      {
+        "text": ", Ruoyu Wang, Jiajun Lv, Yukai Ma, Xingxing Zuo†"
+      }
+    ],
+    "venue": "arXiv 2025",
+    "venueType": "preprint",
+    "tags": [
+      "Humanoid Robotics",
+      "Human-Object Interaction",
+      "Reinforcement Learning"
+    ],
+    "link": "https://arxiv.org/abs/2508.14120",
+    "projectUrl": "https://xingxingzuo.github.io/simgen_hoi/",
+    "citation": "Yuhang Lin, Yijia Xie, Jiahong Xie, Yuehao Huang, Ruoyu Wang, Jiajun Lv, Yukai Ma, Xingxing Zuo. “SimGenHOI: Physically Realistic Whole-Body Humanoid-Object Interaction via Generative Modeling and Reinforcement Learning.” arXiv preprint arXiv:2508.14120, 2025.",
+    "pdfUrl": "https://arxiv.org/pdf/2508.14120"
+  },
+  {
+    "id": "cogddn",
+    "doi": "10.1145/3746027.3755832",
+    "title": "CogDDN: A Cognitive Demand-Driven Navigation with Decision Optimization and Dual-Process Thinking",
+    "image": "assets/publications/cogddn.png",
+    "abstract": "Mobile robots are increasingly required to navigate and interact within unknown and unstructured environments to meet human demands. Demand-driven navigation (DDN) enables robots to identify and locate objects based on implicit human intent, even when object locations are unknown. However, traditional data-driven DDN methods rely on pre-collected data for model training and decision-making, limiting their generalization capability in unseen scenarios. In this paper, we propose CogDDN, a VLM-based framework that emulates the human cognitive and learning mechanisms by integrating fast and slow thinking systems and selectively identifying key objects essential to fulfilling user demands. CogDDN identifies appropriate target objects by semantically aligning detected objects with the given instructions. Furthermore, it incorporates a dual-process decision-making module, comprising a Heuristic Process for rapid, efficient decisions and an Analytic Process that analyzes past errors, accumulates them in a knowledge base, and continuously improves performance. Chain of Thought (CoT) reasoning strengthens the decision-making process. Extensive closed-loop evaluations on the AI2Thor simulator with the ProcThor dataset show that CogDDN outperforms single-view camera-only methods by 15%, demonstrating significant improvements in navigation accuracy and adaptability. The project page is available at https://yuehaohuang.github.io/CogDDN/.",
+    "authors": [
+      {
+        "text": "Yuehao Huang*",
+        "strong": true
+      },
+      {
+        "text": ", Liang Liu*, Shuangming Lei, Yukai Ma, Hao Su, Jianbiao Mei, Pengxiang Zhao, Yaqing Gu, Yong Liu†, Jiajun Lv†"
+      }
+    ],
+    "venue": "ACM MM 2025",
+    "venueType": "conference",
+    "tags": [
+      "Embodied Navigation",
+      "Vision-Language Models",
+      "Demand-Driven Navigation"
+    ],
+    "link": "https://dl.acm.org/doi/abs/10.1145/3746027.3755832",
+    "projectUrl": "https://yuehaohuang.github.io/CogDDN/",
+    "citation": "Yuehao Huang, Liang Liu, Shuangming Lei, Yukai Ma, Hao Su, Jianbiao Mei, Pengxiang Zhao, Yaqing Gu, Yong Liu, Jiajun Lv. “CogDDN: A Cognitive Demand-Driven Navigation with Decision Optimization and Dual-Process Thinking.” Proceedings of the 33rd ACM International Conference on Multimedia, pp. 5237–5246, 2025.",
+    "pdfUrl": "https://arxiv.org/pdf/2507.11334"
+  },
+  {
+    "id": "monocular-event-inertial-odometry",
+    "doi": "10.1109/IROS58592.2024.10802605",
+    "title": "Monocular event-inertial odometry with adaptive decay-based time surface and polarity-aware tracking",
+    "image": "assets/publications/mono.png",
+    "abstract": "Event cameras have garnered considerable attention due to their advantages over traditional cameras in low power consumption, high dynamic range, and no motion blur. This paper proposes a monocular event-inertial odometry incorporating an adaptive decay kernel-based time surface with polarity-aware tracking. We utilize an adaptive decay-based Time Surface to extract texture information from asynchronous events, which adapts to the dynamic characteristics of the event stream and enhances the representation of environmental textures. However, polarity-weighted time surfaces suffer from event polarity shifts during changes in motion direction. To mitigate its adverse effects on feature tracking, we optimize the feature tracking by incorporating an additional polarityinverted time surface to enhance the robustness. Comparative analysis with visual-inertial and event-inertial odometry methods shows that our approach outperforms state-of-the-art techniques, with competitive results across various datasets.",
+    "authors": [
+      {
+        "text": "Kai Tang, Xiaolei Lang, Yukai Ma, "
+      },
+      {
+        "text": "Yuehao Huang",
+        "strong": true
+      },
+      {
+        "text": ", Laijian Li, Yong Liu†, Jiajun Lv†"
+      }
+    ],
+    "venue": "IROS 2024",
+    "venueType": "conference",
+    "tags": [
+      "Event Cameras",
+      "Event-Inertial Odometry",
+      "Feature Tracking"
+    ],
+    "link": "https://ieeexplore.ieee.org/abstract/document/10802605",
+    "citation": "Kai Tang, Xiaolei Lang, Yukai Ma, Yuehao Huang, Laijian Li, Yong Liu, Jiajun Lv. “Monocular event-inertial odometry with adaptive decay-based time surface and polarity-aware tracking.” 2024 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), pp. 12544–12551, 2024.",
+    "pdfUrl": "https://arxiv.org/pdf/2409.13971"
+  },
+  {
+    "id": "riders",
+    "doi": "10.1109/TITS.2024.3432996",
+    "title": "RIDERS: Radar-Infrared Depth Estimation for Robust Sensing",
+    "image": "assets/publications/riders.jpg",
+    "abstract": "Dense depth recovery is crucial in autonomous driving, serving as a foundational element for obstacle avoidance, 3D object detection, and local path planning. Adverse weather conditions, including haze, dust, rain, snow, and darkness, introduce significant challenges to accurate dense depth estimation, thereby posing substantial safety risks in autonomous driving. These challenges are particularly pronounced for traditional depth estimation methods that rely on short electromagnetic wave sensors, such as visible spectrum cameras and near-infrared LiDAR, due to their susceptibility to diffraction noise and occlusion in such environments. To fundamentally overcome this issue, we present a novel approach for robust metric depth estimation by fusing a millimeter-wave radar and a monocular infrared thermal camera, which are capable of penetrating atmospheric particles and unaffected by lighting conditions. Our proposed Radar-Infrared fusion method achieves highly accurate and finely detailed dense depth estimation through three stages, including monocular depth prediction with global scale alignment, quasi-dense radar augmentation by learning radar-pixels correspondences, and local scale refinement of dense depth using a scale map learner. Our method achieves exceptional visual quality and accurate metric estimation by addressing the challenges of ambiguity and misalignment that arise from directly fusing multi-modal long-wave features. We evaluate the performance of our approach on the NTU4DRadLM dataset and our self-collected challenging ZJU-Multispectrum dataset. Especially noteworthy is the unprecedented robustness demonstrated by our proposed method in smoky scenarios. Our code will be released at https://github.com/MMOCKING/RIDERS.",
+    "authors": [
+      {
+        "text": "Han Li*, Yukai Ma*, "
+      },
+      {
+        "text": "Yuehao Huang",
+        "strong": true
+      },
+      {
+        "text": ", Yaqing Gu, Weihua Xu, Yong Liu†, Xingxing Zuo†"
+      }
+    ],
+    "venue": "IEEE T-ITS 2024",
+    "venueType": "journal",
+    "tags": [
+      "Depth Estimation",
+      "Radar",
+      "Thermal Imaging"
+    ],
+    "link": "https://ieeexplore.ieee.org/abstract/document/10623522",
+    "codeUrl": "https://github.com/MMOCKING/RIDERS",
+    "citation": "Han Li, Yukai Ma, Yuehao Huang, Yaqing Gu, Weihua Xu, Yong Liu, Xingxing Zuo. “RIDERS: Radar-Infrared Depth Estimation for Robust Sensing.” IEEE Transactions on Intelligent Transportation Systems, vol. 25, no. 11, pp. 18764–18778, 2024.",
+    "pdfUrl": "https://arxiv.org/pdf/2402.02067"
+  }
+]

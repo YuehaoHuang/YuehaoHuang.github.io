@@ -1,0 +1,98 @@
+{
+  "laro": {
+    "template": "basic",
+    "category": "* Equal contribution · † Corresponding author",
+    "labels": {
+      "abstract": "Paper summary"
+    }
+  },
+  "navdata": {
+    "template": "basic",
+    "category": "† Corresponding author",
+    "labels": {
+      "abstract": "Paper summary"
+    }
+  },
+  "activemoma": {
+    "template": "basic",
+    "category": "† Corresponding author · ‡ Project lead"
+  },
+  "deconav-act": {
+    "template": "basic",
+    "category": "* Equal contribution · † Corresponding author · ‡ Project lead"
+  },
+  "gamma-scape": {
+    "template": "basic",
+    "category": "* Equal contribution · † Corresponding author · ‡ Project lead"
+  },
+  "avert-vln": {
+    "template": "basic",
+    "category": "* Equal contribution · † Corresponding author · ‡ Project lead",
+    "labels": {
+      "abstract": "Paper summary"
+    }
+  },
+  "river-vln": {
+    "template": "basic",
+    "labels": {
+      "abstract": "Paper summary"
+    }
+  },
+  "wnm-3d": {
+    "template": "basic",
+    "category": "* Equal contribution · † Corresponding author · ‡ Project lead"
+  },
+  "sage-nav": {
+    "template": "basic",
+    "category": "* Equal contribution · † Corresponding author"
+  },
+  "drivestack-vla": {
+    "template": "basic",
+    "category": "* Equal contribution · † Corresponding author"
+  },
+  "gn0": {
+    "template": "basic",
+    "category": "* Equal contribution · † Corresponding author · ‡ Project lead",
+    "labels": {
+      "abstract": "Paper summary"
+    }
+  },
+  "drive-cascade": {
+    "template": "basic",
+    "category": "* Equal contribution · † Corresponding author",
+    "labels": {
+      "abstract": "Paper summary"
+    }
+  },
+  "sparseworld": {
+    "template": "basic",
+    "category": "* Equal contribution · † Corresponding author"
+  },
+  "pa-evio": {
+    "template": "basic",
+    "category": "* Equal contribution · † Corresponding author"
+  },
+  "mas-bench": {
+    "template": "basic",
+    "category": "* Equal contribution · † Corresponding author · ‡ Project lead",
+    "labels": {
+      "abstract": "Paper summary"
+    }
+  },
+  "simgenhoi": {
+    "template": "basic",
+    "category": "† Corresponding author"
+  },
+  "cogddn": {
+    "template": "basic",
+    "category": "* Equal contribution · † Corresponding author"
+  },
+  "monocular-event-inertial-odometry": {
+    "template": "basic",
+    "category": "† Corresponding author"
+  },
+  "riders": {
+    "template": "basic",
+    "category": "* Equal contribution · † Corresponding author"
+  }
+}

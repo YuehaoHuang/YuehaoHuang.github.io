@@ -1,0 +1,23 @@
+{
+  "enabled": true,
+  "items": [
+    {
+      "title": "Champion, ATEC 2025 Technology Elite Competition",
+      "year": "2025-12-07",
+      "organization": "ATEC Organizing Committee",
+      "description": "Representing APRIL Lab, won the championship in the ATEC 2025 Technology Elite Competition held in Hong Kong."
+    },
+    {
+      "title": "First Prize, National University Student Intelligent Car Racing",
+      "year": "2022-08-20",
+      "organization": "Chinese Association of Automation",
+      "description": "Awarded for outstanding technical implementation in intelligent vehicle design and control."
+    },
+    {
+      "title": "Second Prize, National Undergraduate Electronics Design Contest",
+      "year": "2021-11-04",
+      "organization": "Organizing Committee of National Undergraduate Electronics Design Contest",
+      "description": "Recognized for excellence in practical electronic system design and engineering."
+    }
+  ]
+}

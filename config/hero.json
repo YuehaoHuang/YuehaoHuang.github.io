@@ -1,0 +1,52 @@
+{
+  "name": "Yuehao Huang",
+  "title": "Ph.D. Student · APRIL Lab, Zhejiang University",
+  "profileImage": "assets/yuehao-huang-framed.svg",
+  "brandLogo": "assets/yuehao-mark.png",
+  "descriptions": [
+    {
+      "icon": "bot",
+      "text": "Embodied Navigation"
+    },
+    {
+      "icon": "car-front",
+      "text": "Autonomous Driving"
+    },
+    {
+      "icon": "wand-sparkles",
+      "text": "AIGC"
+    }
+  ],
+  "primaryLinks": [
+    {
+      "label": "CV",
+      "asset": "assets/Yuehao-Huang-CV.pdf",
+      "preview": "pdf"
+    },
+    {
+      "label": "APRIL Lab",
+      "url": "https://april.zju.edu.cn/"
+    },
+    {
+      "label": "ORCID",
+      "url": "https://orcid.org/0009-0002-9397-8341"
+    }
+  ],
+  "socialLinks": [
+    {
+      "label": "Email",
+      "icon": "email",
+      "url": "mailto:yuehaohuang@zju.edu.cn"
+    },
+    {
+      "label": "GitHub",
+      "icon": "github",
+      "url": "https://github.com/YuehaoHuang"
+    },
+    {
+      "label": "Google Scholar",
+      "icon": "scholar",
+      "url": "https://scholar.google.com/citations?user=SUVd_ZIAAAAJ"
+    }
+  ]
+}

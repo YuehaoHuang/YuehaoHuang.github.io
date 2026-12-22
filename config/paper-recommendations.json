@@ -1,0 +1,16 @@
+{
+  "enabled": true,
+  "endpoint": "",
+  "limit": 4,
+  "cacheMinutes": 30,
+  "daily": {
+    "enabled": false,
+    "limit": 4,
+    "cacheMinutes": 360,
+    "keywords": [
+      "Embodied Navigation",
+      "Autonomous Driving",
+      "AIGC"
+    ]
+  }
+}

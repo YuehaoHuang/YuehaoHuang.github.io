@@ -1,0 +1,106 @@
+[
+  {
+    "title": "LARO",
+    "image": "assets/publications/laro.png",
+    "meta": "Visual Navigation",
+    "text": "LARO uses a single world model to plan several routes and predict what a robot would see along each one. It chooses the route whose predicted view best matches the goal image.",
+    "action": "demo",
+    "link": "https://laronav.github.io/"
+  },
+  {
+    "title": "ActiveMoMa",
+    "image": "assets/publications/activemoma.png",
+    "meta": "Mobile Manipulation",
+    "text": "ActiveMoMa tests possible recovery actions in simulation to teach a mobile robot when to retry a failed action and when to change its plan.",
+    "links": {
+      "demo": "https://activemoma.github.io/",
+      "github": "https://github.com/Gamma-Robot/ActiveMoMa"
+    }
+  },
+  {
+    "title": "γ-Scape",
+    "image": "assets/publications/γ-Scape.png",
+    "meta": "Mobile Manipulation",
+    "text": "γ-Scape is a simulator and benchmark where robots navigate and manipulate objects in the same environment. Agents can solve each task in different ways and use feedback from their attempts to revise their programs.",
+    "action": "demo",
+    "link": "https://gamma-scape.github.io/"
+  },
+  {
+    "title": "WNM-3D",
+    "image": "assets/publications/wnm-3d.png",
+    "meta": "Vision-and-Language Navigation",
+    "text": "WNM-3D conditions a navigation world model on 3D scene geometry to predict how the agent's views will change as it moves.",
+    "links": {
+      "github": "https://github.com/TeleHuman/WNM-3D",
+      "demo": "https://wnm-3d.github.io/"
+    }
+  },
+  {
+    "title": "DriveStack-VLA",
+    "image": "assets/publications/drivestack.jpg",
+    "meta": "Autonomous Driving",
+    "text": "DriveStack-VLA aligns an autonomous driving policy with a render teacher to bring bird's-eye-view geometry into motion planning.",
+    "action": "demo",
+    "link": "https://anonymous.4open.science/w/drivestack-vla/index.html"
+  },
+  {
+    "title": "GN0",
+    "image": "assets/publications/gn0.png",
+    "meta": "Vision-and-Language Navigation",
+    "text": "GN0 pairs GN-Matrix, a navigation dataset, with a 3D Gaussian splatting simulator. Its GN-Bench benchmark evaluates agents on tasks that include following a person, following instructions, and finding a goal. The BAE policy learns from demonstrations and reinforcement learning.",
+    "links": {
+      "github": "https://github.com/TeleHuman/GN0",
+      "demo": "https://telehuman-gn0.github.io/"
+    }
+  },
+  {
+    "title": "Drive-Cascade",
+    "image": "assets/publications/drivecascade.png",
+    "meta": "Autonomous Driving",
+    "text": "Drive-Cascade first predicts how a driving scene's 3D occupancy changes over time. It then uses that shared geometry to synthesize LiDAR scans and video that depict the same scene.",
+    "action": "demo",
+    "link": "https://summersray.github.io/Drive-Cascade/"
+  },
+  {
+    "title": "SparseWorld",
+    "image": "assets/publications/sparseworld.png",
+    "meta": "Autonomous Driving",
+    "text": "SparseWorld forecasts a driving scene using sparse map elements and traffic participants, reducing the cost of predicting future scenes for an end-to-end driving system.",
+    "action": "demo",
+    "link": "https://wryzju.github.io/SparseWorld/"
+  },
+  {
+    "title": "PA-EVIO",
+    "image": "assets/publications/pa-evio.png",
+    "meta": "Event Cameras",
+    "text": "PA-EVIO adapts its time surface to event-camera activity and accounts for polarity changes when tracking features for visual-inertial odometry.",
+    "links": {
+      "github": "https://github.com/APRIL-ZJU/PA-EVIO",
+      "demo": "https://atkai.github.io/publication/2026-01-12-paper"
+    }
+  },
+  {
+    "title": "SimGenHOI",
+    "image": "assets/publications/simgenhoi.png",
+    "meta": "Humanoid Robotics",
+    "text": "SimGenHOI combines generative modeling and reinforcement learning to produce whole-body interactions between humanoid robots and physical objects.",
+    "action": "demo",
+    "link": "https://xingxingzuo.github.io/simgen_hoi/"
+  },
+  {
+    "title": "CogDDN",
+    "image": "assets/publications/cogddn.png",
+    "meta": "Embodied Navigation",
+    "text": "CogDDN combines fast decisions with a slower reasoning process that records mistakes, helping a robot find objects that satisfy a user's request.",
+    "action": "demo",
+    "link": "https://yuehaohuang.github.io/CogDDN/"
+  },
+  {
+    "title": "RIDERS",
+    "image": "assets/publications/riders.jpg",
+    "meta": "Depth Estimation",
+    "text": "RIDERS combines millimeter-wave radar with a thermal camera to estimate scene depth when visibility or lighting makes conventional cameras unreliable.",
+    "action": "github",
+    "link": "https://github.com/MMOCKING/RIDERS"
+  }
+]

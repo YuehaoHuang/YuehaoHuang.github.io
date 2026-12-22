@@ -1,0 +1,266 @@
+[
+  {
+    "date": "2026.12.17",
+    "segments": [
+      {
+        "text": "🎉 Paper "
+      },
+      {
+        "text": "WNM-3D: A World Navigation Model with 3D Scene Conditioning for Closed-Loop VLN",
+        "href": "https://arxiv.org/abs/2608.07267"
+      },
+      {
+        "text": " is accepted by "
+      },
+      {
+        "text": "ICLR 2027",
+        "strong": true
+      },
+      {
+        "text": "!"
+      }
+    ]
+  },
+  {
+    "date": "2026.12.10",
+    "segments": [
+      {
+        "text": "🎉 Paper "
+      },
+      {
+        "text": "DriveStack-VLA: Render-Teacher Alignment for End-to-End Autonomous Driving",
+        "href": "https://arxiv.org/abs/2606.24051"
+      },
+      {
+        "text": " is accepted by "
+      },
+      {
+        "text": "IEEE RA-L 2026",
+        "strong": true
+      },
+      {
+        "text": "!"
+      }
+    ]
+  },
+  {
+    "date": "2026.11.27",
+    "segments": [
+      {
+        "text": "🎉 Paper "
+      },
+      {
+        "text": "Metamorphous adaptability in robotic systems through intelligent structural evolvement",
+        "strong": true
+      },
+      {
+        "text": " is accepted by "
+      },
+      {
+        "text": "Nature Communications 2026",
+        "strong": true
+      },
+      {
+        "text": "!"
+      }
+    ]
+  },
+  {
+    "date": "2026.06.17",
+    "segments": [
+      {
+        "text": "🎉 Paper "
+      },
+      {
+        "text": "SAGE-Nav: Leveraging LLM Planning and Alignment Fusion for Hierarchical Scene Graph-Guided Navigation",
+        "href": "https://arxiv.org/abs/2606.25497"
+      },
+      {
+        "text": " is accepted by "
+      },
+      {
+        "text": "IROS 2026",
+        "strong": true
+      },
+      {
+        "text": "!"
+      }
+    ]
+  },
+  {
+    "date": "2026.06.17",
+    "segments": [
+      {
+        "text": "🎉 Paper "
+      },
+      {
+        "text": "SparseWorld: Enhancing End-to-End Autonomous Driving via World Models with Sparse Scene Representation",
+        "href": "https://arxiv.org/abs/2605.24354"
+      },
+      {
+        "text": " is accepted by "
+      },
+      {
+        "text": "IROS 2026",
+        "strong": true
+      },
+      {
+        "text": "!"
+      }
+    ]
+  },
+  {
+    "date": "2026.04.04",
+    "segments": [
+      {
+        "text": "🎉 Paper "
+      },
+      {
+        "text": "MAS-Bench: A Unified Benchmark for Shortcut-Augmented Hybrid Mobile GUI Agents",
+        "href": "https://aclanthology.org/2026.acl-long.316/"
+      },
+      {
+        "text": " is accepted by "
+      },
+      {
+        "text": "ACL 2026",
+        "strong": true
+      },
+      {
+        "text": "!"
+      }
+    ]
+  },
+  {
+    "date": "2026.02.21",
+    "segments": [
+      {
+        "text": "🎉 Paper "
+      },
+      {
+        "text": "Drive-Cascade: Autoregressive Occupancy to LiDAR and Video Synthesis",
+        "href": "https://summersray.github.io/Drive-Cascade/"
+      },
+      {
+        "text": " is accepted by "
+      },
+      {
+        "text": "CVPR Findings 2026",
+        "strong": true
+      },
+      {
+        "text": "!"
+      }
+    ]
+  },
+  {
+    "date": "2026.01.11",
+    "segments": [
+      {
+        "text": "🎉 Paper "
+      },
+      {
+        "text": "PA-EVIO: Polarity-aided Event-Visual-Inertial Odometry with Adaptive Event Representation",
+        "href": "https://ieeexplore.ieee.org/abstract/document/11345289"
+      },
+      {
+        "text": " is accepted by "
+      },
+      {
+        "text": "IEEE TIM 2026",
+        "strong": true
+      },
+      {
+        "text": "!"
+      }
+    ]
+  },
+  {
+    "date": "2025.12.07",
+    "segments": [
+      {
+        "text": "🏆 Thrilled to share that our team from APRIL Lab won the "
+      },
+      {
+        "text": "Championship",
+        "strong": true
+      },
+      {
+        "text": " at the "
+      },
+      {
+        "text": "ATEC 2025 Technology Elite Competition",
+        "href": "https://www.atecup.com/competitions/100009"
+      },
+      {
+        "text": "!"
+      }
+    ]
+  },
+  {
+    "date": "2025.07.05",
+    "segments": [
+      {
+        "text": "🎉 Paper "
+      },
+      {
+        "text": "CogDDN: A Cognitive Demand-Driven Navigation with Decision Optimization and Dual-Process Thinking",
+        "href": "https://yuehaohuang.github.io/CogDDN/"
+      },
+      {
+        "text": " is accepted by "
+      },
+      {
+        "text": "ACM MM 2025",
+        "strong": true
+      },
+      {
+        "text": "!"
+      }
+    ]
+  },
+  {
+    "date": "2024.07.11",
+    "segments": [
+      {
+        "text": "🎉 Paper "
+      },
+      {
+        "text": "RIDERS: Radar-Infrared Depth Estimation for Robust Sensing",
+        "href": "https://ieeexplore.ieee.org/abstract/document/10623522"
+      },
+      {
+        "text": " is accepted by "
+      },
+      {
+        "text": "IEEE T-ITS 2024",
+        "strong": true
+      },
+      {
+        "text": "!"
+      }
+    ]
+  },
+  {
+    "date": "2024.06.30",
+    "segments": [
+      {
+        "text": "🎉 Paper "
+      },
+      {
+        "text": "Monocular event-inertial odometry with adaptive decay-based time surface and polarity-aware tracking",
+        "href": "https://ieeexplore.ieee.org/abstract/document/10802605"
+      },
+      {
+        "text": " is accepted by "
+      },
+      {
+        "text": "IROS 2024",
+        "strong": true
+      },
+      {
+        "text": "!"
+      }
+    ]
+  }
+]

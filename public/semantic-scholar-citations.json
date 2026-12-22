@@ -1,0 +1,97 @@
+{
+  "laro": {
+    "sourceId": "ARXIV:2612.26008",
+    "paperId": "9e22d7379cfaa4a14f2c60d81b5705f8bafa5bd9",
+    "citationCount": 0
+  },
+  "navdata": {
+    "sourceId": "ARXIV:2612.24029",
+    "paperId": "5572e88f3e0d505c5cf3568a4f463362b92416f7",
+    "citationCount": 0
+  },
+  "activemoma": {
+    "sourceId": "ARXIV:2612.03729",
+    "paperId": "8e294575bf75c2aaad4a2ac14ad6688a12f4e9e3",
+    "citationCount": 0
+  },
+  "deconav-act": {
+    "sourceId": "ARXIV:2611.32683",
+    "paperId": "9983337b0dbddaa1a0ba344656b9c90670c79a06",
+    "citationCount": 1
+  },
+  "gamma-scape": {
+    "sourceId": "ARXIV:2611.27306",
+    "paperId": "33a71b93caea1ec8b6d6dfa5912481938568ef83",
+    "citationCount": 2
+  },
+  "avert-vln": {
+    "sourceId": "ARXIV:2609.39579",
+    "paperId": "689218ef2cd5f04e4ba3c528447b8fa13aeafc78",
+    "citationCount": 1
+  },
+  "river-vln": {
+    "sourceId": "ARXIV:2609.23423",
+    "paperId": "317cc5d3104107098bae7cd5bf69eb12953240b9",
+    "citationCount": 0
+  },
+  "wnm-3d": {
+    "sourceId": "ARXIV:2608.07267",
+    "paperId": "74257100ad8c273b90dbaaba190e1f699ec9df0a",
+    "citationCount": 7
+  },
+  "sage-nav": {
+    "sourceId": "DOI:10.1109/iros61738.2026.11776529",
+    "paperId": "026e092933a976c2ea576cf4423d88e4946825ae",
+    "citationCount": 6
+  },
+  "drivestack-vla": {
+    "sourceId": "ARXIV:2606.24051",
+    "paperId": "47b9213a940ceb95f2c40ebeb578f403327f9c5b",
+    "citationCount": 1
+  },
+  "gn0": {
+    "sourceId": "ARXIV:2606.03682",
+    "paperId": "797b5845ba4d5ea8c72d406186cd07b693a77258",
+    "citationCount": 11
+  },
+  "drive-cascade": {
+    "sourceId": "DOI:10.1109/cvprf71909.2026.00438",
+    "paperId": "f54c4e9672af61908cb0285d790bed13c8433606",
+    "citationCount": 0
+  },
+  "sparseworld": {
+    "sourceId": "DOI:10.1109/iros61738.2026.11777033",
+    "paperId": "f7dbab42242d7285ab3364d0047df19dff5d4aa4",
+    "citationCount": 2
+  },
+  "pa-evio": {
+    "sourceId": "DOI:10.1109/tim.2026.3652739",
+    "paperId": "52f49e0d482f350c96e4ec5037d0669aaf90175d",
+    "citationCount": 3
+  },
+  "mas-bench": {
+    "sourceId": "ARXIV:2509.06477",
+    "paperId": "52d34e4c0fe566a3af348eb59af79e1439d4bd47",
+    "citationCount": 17
+  },
+  "simgenhoi": {
+    "sourceId": "ARXIV:2508.14120",
+    "paperId": "7f69c33ef4e3d15f1a64cba15bedeb472c73acf2",
+    "citationCount": 7
+  },
+  "cogddn": {
+    "sourceId": "DOI:10.1145/3746027.3755832",
+    "paperId": "eca36699a775927e9451c5c01798442e6811c867",
+    "citationCount": 15
+  },
+  "monocular-event-inertial-odometry": {
+    "sourceId": "DOI:10.1109/iros58592.2024.10802605",
+    "paperId": "10a2ebb6a730302b94d182068df2eb1c042081a1",
+    "citationCount": 10
+  },
+  "riders": {
+    "sourceId": "DOI:10.1109/tits.2024.3432996",
+    "paperId": "953ef873df052e3161e7bb615b9fb22bb4de8e15",
+    "citationCount": 13
+  }
+}

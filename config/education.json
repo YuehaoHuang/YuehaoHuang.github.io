@@ -1,0 +1,21 @@
+{
+  "enabled": true,
+  "items": [
+    {
+      "institution": "Zhejiang University",
+      "degree": "PhD",
+      "field": "Control Science and Engineering",
+      "period": "2023-09 – Present",
+      "location": "Hangzhou, China",
+      "description": "Member of APRIL Lab, supervised by Prof. Yong Liu. Research focuses on Embodied Navigation, Autonomous Driving, and AIGC."
+    },
+    {
+      "institution": "Hangzhou Dianzi University",
+      "degree": "Bachelor of Engineering",
+      "field": "Intelligence Science and Technology",
+      "period": "2019-09 – 2023-06",
+      "location": "Hangzhou, China",
+      "description": "Vice President of the Automation Student Science and Technology Association. Supervised by Prof. Qiuxuan Wu."
+    }
+  ]
+}
