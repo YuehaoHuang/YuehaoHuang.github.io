@@ -1,4 +1,11 @@
 {
+  "mima": {
+    "template": "basic",
+    "category": "* Equal contribution · † Corresponding author",
+    "labels": {
+      "abstract": "Paper summary"
+    }
+  },
   "laro": {
     "template": "basic",
     "category": "* Equal contribution · † Corresponding author",

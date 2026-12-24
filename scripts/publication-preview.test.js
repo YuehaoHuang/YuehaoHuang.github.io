@@ -21,7 +21,12 @@ test("all custom layouts and a new paper without preview data render", async () 
       assert.equal((html.match(/id="study-abstract"/g) || []).length, 1);
       assert.ok(html.indexOf('id="study-abstract"') < html.indexOf('class="study-bottom"'));
       if (html.includes('aria-label="Method overview"')) assert.ok(html.indexOf('id="study-abstract"') < html.indexOf('aria-label="Method overview"'));
-      assert.match(html, /aria-haspopup="dialog"[^>]*>.*?Paper<\/button>/);
+      if (paper.pdfUrl) {
+        assert.match(html, /aria-haspopup="dialog"[^>]*>.*?Paper<\/button>/);
+      } else {
+        const paperLink = html.match(/<a href="([^"]+)" target="_blank" rel="noreferrer"><svg[^>]*>.*?<\/svg>Paper<\/a>/);
+        assert.equal(paperLink?.[1], renderToStaticMarkup(paper.link));
+      }
       return html;
     }
     for (const paper of publications) checkPaper(paper, publications);

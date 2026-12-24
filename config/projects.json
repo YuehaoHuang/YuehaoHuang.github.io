@@ -1,5 +1,13 @@
 [
   {
+    "title": "MIMA",
+    "image": "assets/publications/mima.png",
+    "meta": "Metamorphic Robotics",
+    "text": "MIMA helps a robot reshape its body to navigate obstacles. It uses the task and surrounding terrain to identify feasible shapes, compares their energy costs, and plans how to move each joint.",
+    "action": "github",
+    "link": "https://github.com/SIR-meta-control/MIMA"
+  },
+  {
     "title": "LARO",
     "image": "assets/publications/laro.png",
     "meta": "Visual Navigation",

@@ -1,5 +1,34 @@
 [
   {
+    "id": "mima",
+    "doi": "10.1038/s41467-026-80844-7",
+    "title": "Metamorphous adaptability in robotic systems through intelligent structural evolvement",
+    "image": "assets/publications/mima.png",
+    "abstract": "A robot that encounters a narrow passage can change the shape of its body to fit through. The meta-Sarrus mechanism lets a single robot switch between different body structures and ways of moving. MIMA uses a multimodal language model to interpret the task and surroundings, then combines geometric reasoning with a graph neural network to identify shapes the robot can adopt. It selects a configuration based on energy use and plans the joint movements needed to reach it. In indoor and outdoor trials, the robot changed its shape to navigate obstacles.",
+    "authors": [
+      {
+        "text": "Qi Chen*, Jinghui He*, "
+      },
+      {
+        "text": "Yuehao Huang*",
+        "strong": true
+      },
+      {
+        "text": ", Renjie Zhu*, Zhao Tang, Jiatai Huang, Youcheng Han, Xianming Feng, Tianyang Hu, Jiangning Zhang, Haoyang He, Dongliang Fan, Yong Liu†, Jamie Paik†, Jian S. Dai†"
+      }
+    ],
+    "venue": "Nature Communications 2026",
+    "venueType": "journal",
+    "tags": [
+      "Metamorphic Robotics",
+      "Robot Reconfiguration",
+      "Multimodal Perception"
+    ],
+    "link": "https://www.nature.com/articles/s41467-026-80844-7",
+    "codeUrl": "https://github.com/SIR-meta-control/MIMA",
+    "citation": "Qi Chen, Jinghui He, Yuehao Huang, Renjie Zhu, Zhao Tang, Jiatai Huang, Youcheng Han, Xianming Feng, Tianyang Hu, Jiangning Zhang, Haoyang He, Dongliang Fan, Yong Liu, Jamie Paik, Jian S. Dai. “Metamorphous adaptability in robotic systems through intelligent structural evolvement.” Nature Communications, 2026. https://doi.org/10.1038/s41467-026-80844-7"
+  },
+  {
     "id": "laro",
     "title": "LARO: Look-Ahead and Roll-Out with a Dual-Mode World-Action Model for Visual Navigation",
     "image": "assets/publications/laro.png",
